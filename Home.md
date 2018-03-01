@@ -34,9 +34,9 @@ Also, if you are a student or a startup there are Microsoft programs created to 
  	<li><a href="https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits/">MSDN Dev/Test Credit</a></li>
 </ul>
 <h2>Service</h2>
-The service is defines tasks for processing messages posted to the IGL backbone.  This is a .net library, IGL.Service and is available via Nuget: <a href="https://github.com/spikesoftware/IndieGamesLab/wiki/IGL.Service">IGL.Service</a>.
+The service is defines tasks for processing messages posted to the IGL backbone.  This is a .net library, IGL.Service and is available via Nuget: <a href="https://www.nuget.org/packages/IGL.Service/">IGL.Service</a>.
 
-Additional information on the IGL Service.
+Additional information on the <a href="https://github.com/spikesoftware/IndieGamesLab/wiki/IGL.Service">IGL Service</a>.
 <h2>Client</h2>
 A client is any technology that can make a https call.  There is a .net client library, IGL.Client, that designed to simplify the messaging and is available via Nuget: <a href="https://www.nuget.org/packages/IGL.Client/">IGL.Client</a>.
 
