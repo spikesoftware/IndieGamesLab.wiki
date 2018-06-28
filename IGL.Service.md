@@ -5,7 +5,7 @@ The GamePacketReceiver is an abstract service used to receive messages posted to
 <h2>Extending GamePacketReceiver</h2>
 The GamePacketReceiver should be extended and a simple example can be viewed in the unit tests.
 
-`
+<pre>
 internal class TestGamePacketReceiver : GamePacketReceiver
 {
     public TestGamePacketReceiver(IConfiguration configuration, ServiceBusMessagingFactory factory) : base(
@@ -18,4 +18,4 @@ internal class TestGamePacketReceiver : GamePacketReceiver
         return true;
     }
 }
-`
+</pre>
