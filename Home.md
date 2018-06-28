@@ -10,9 +10,9 @@ The goals of IndieGamesLab are as follows:
 </ul>
 IGL has been designed to not compete with existing messaging solution like <a href="https://www.photonengine.com/en-US/Photon">Photon </a>and <a href="https://unity3d.com/services/multiplayer">Unity Multiplayer</a> in regards to real time networking.  IGL is more suited for messaging scenarios requiring custom back-end processing, auditing/logging or turn-based games.
 <h1>Source</h1>
-The community repository for the framework is hosted on GIT: <a href="https://github.com/spikesoftware/IndieGamesLab">IndieGamesLab</a>.  The framework contains the common classes and core functionality for IGL.  The community repository for the samples is hosted on GIT: <a href="https://github.com/spikesoftware/IndieGamesLab-Samples">IndieGamesLab.Samples</a>.  The samples illustrate how the framework can be used in game development.  The source is only required if you wish to contribute to the community by making a change.
+The community repository for the framework is hosted on GIT: <a href="https://github.com/spikesoftware/IndieGamesLab">IndieGamesLab</a>.  The framework contains the common classes and core functionality for IGL.  The community repository for the samples is hosted on GIT: <a href="https://github.com/spikesoftware/IndieGamesLab-Samples">IndieGamesLab.Samples</a>. The samples illustrate how the framework can be used in game development. The source is only required if you wish to contribute to the community by making a change.
 <h1>Overview</h1>
-The solution is broken into two main components: Service and Client.  The intention is there will be multiple clients sending and receiving messages from a central service.  Each message will sent securely with encrypted content limiting the chance for packets to be intercepted and altered.  The communication uses the Azure Service Bus and can support communication at a global level though the speed and cost can be improved when multiple Azure data-centers are used and when the service bus and IGL Service are located in the same data-center.
+The solution is broken into two main components: Common and Service. The intention is there will be multiple clients sending and receiving messages from a central service. Each message will sent securely with encrypted content limiting the chance for packets to be intercepted and altered.  The communication uses the Azure Service Bus and can support communication at a global level though the speed and cost can be improved when multiple Azure data-centers are used and when the service bus and IGL Service are located in the same data-center.
 <h2>Getting Started in Azure</h2>
 There are many great resources to getting started in Azure.  Creating a subscription is simple:
 <ul>
@@ -37,7 +37,3 @@ Also, if you are a student or a startup there are Microsoft programs created to 
 The service is defines tasks for processing messages posted to the IGL backbone.  This is a .net library, IGL.Service and is available via Nuget: <a href="https://www.nuget.org/packages/IGL.Service/">IGL.Service</a>.
 
 Additional information on the <a href="https://github.com/spikesoftware/IndieGamesLab/wiki/IGL.Service">IGL Service</a>.
-<h2>Client</h2>
-A client is any technology that can make a https call.  There is a .net client library, IGL.Client, that designed to simplify the messaging and is available via Nuget: <a href="https://www.nuget.org/packages/IGL.Client/">IGL.Client</a>.
-
-Additional information on the <a href="https://github.com/spikesoftware/IndieGamesLab/wiki/IGL.Client">IGL Client</a>.
